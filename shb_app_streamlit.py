@@ -184,7 +184,7 @@ cols_show = [c for c in ["fecha_hora","id_evento","id_paciente","paciente","eps"
 st.dataframe(f[cols_show].head(200))
 
 # ===== Alertas =====
-st.subheader("Alertas (si tu dataset las trae)")
+st.subheader("Alertas")
 if "tipo" in f.columns:
     # Ya es un DF de alertas (si cargaste df_alertas). Si no, ignora.
     pass
